@@ -35,5 +35,3 @@ Finally, paste your token into token.txt. This is never collected anywhere and i
 
 After this, feel free to start up the bot.
 
-
-Invite link: https://discordapp.com/api/oauth2/authorize?client_id=676893519423602688&permissions=805829696&scope=bot
